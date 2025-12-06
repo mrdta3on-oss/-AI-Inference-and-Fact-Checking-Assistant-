@@ -1,0 +1,5 @@
+{
+  "name": "Burhan AI - Logic & Fact Checker",
+  "description": "An advanced AI assistant for analyzing arguments, detecting bias, and verifying facts using Google Gemini.",
+  "requestFramePermissions": []
+}
